@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.31.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true,
+  "scripts": {
+    "build": "esbuild entry.jsx --bundle --minify --target=safari15 --outfile=../docs/yitu/game.js && node -e \"require(\\\"fs\\\").copyFileSync(\\\"app/globals.css\\\",\\\"../docs/yitu/game.css\\\")\"",
+    "test": "node checks/gameplay.mjs"
+  }
+}
